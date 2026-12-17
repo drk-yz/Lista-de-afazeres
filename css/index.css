@@ -75,9 +75,10 @@ h1{
     background-color: rgb(119, 110, 170);
     border-radius: 15px;
     box-shadow: 4px 4px 20px 3px rgba(0, 0, 0, 0.3);
+    box-sizing: border-box;
+    margin: 30px auto 60px;
     
     padding: 25px; 
-    margin: 30px 5px 60px 5px; 
     width: 95%;
     max-width: 1400px; 
     min-height: 150px; 
